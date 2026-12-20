@@ -3,7 +3,7 @@ import { MetadataRoute } from 'next'
 export default function sitemap(): MetadataRoute.Sitemap {
     return [
         {
-            url: 'https://spoton-web-app.vercel.app',
+            url: 'https://spotonmusic.duckdns.org/',
             lastModified: new Date(),
             changeFrequency: 'weekly',
             priority: 1,

@@ -18,3 +18,8 @@ Experience the app live on the following platforms:
 ---
 Built with ❤️ using Next.js and Firebase.
 
+## License
+
+Copyright (c) 2025-2026 Zohaib Baig. Released under the [MIT No-AI License](LICENSE): the MIT terms plus one restriction.
+You may use, copy, change and share this project, but you may not train AI models on it or feed its code to AI tools.
+Because of that restriction it is not the standard MIT License and not open source by the usual definition.

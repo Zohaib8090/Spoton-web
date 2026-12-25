@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 import { AppProvider } from '@/components/app-provider';
 
-const SITE_URL = 'https://spotonmusic.duckdns.org';
+const SITE_URL = 'https://spoton.zohaibbaig.com';
 const DESCRIPTION =
   'Your personal music streaming companion. Search, play, build playlists and see lyrics.';
 

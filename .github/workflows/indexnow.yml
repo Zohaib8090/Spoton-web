@@ -11,7 +11,7 @@ jobs:
   ping:
     runs-on: ubuntu-latest
     env:
-      HOST: spotonmusic.duckdns.org
+      HOST: spoton.zohaibbaig.com
       KEY: bfe2d5b7c64a5c301bc324a3858bb3b3
     steps:
       - name: Wait for the site to redeploy

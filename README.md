@@ -6,7 +6,8 @@ Spoton is a premium music and video streaming platform. This application allows 
 
 Experience the app live on the following platforms:
 
-- **Render**: https://spotonmusic.duckdns.org/
+- **Main address (Vercel)**: https://spoton.zohaibbaig.com/
+- **Older address (Render)**: https://spotonmusic.duckdns.org/
 
 ## Key Features
 

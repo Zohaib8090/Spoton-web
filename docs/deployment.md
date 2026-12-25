@@ -2,13 +2,14 @@
 
 Three configs exist in the repo; the project has been run on Render and Vercel.
 
-## Render (live site: https://spotonmusic.duckdns.org/)
+## Render (older address: https://spotonmusic.duckdns.org/)
 - Blueprint: `render.yaml` (free web service, Node 20.19.0, `npm ci && npm run build`, `npm run start`).
 - All secrets use `sync: false`: they are created empty and **must be filled in the Render dashboard**, then redeploy (use "Clear build cache & deploy" after changing `NEXT_PUBLIC_*`).
 - The free plan sleeps after inactivity. `scripts/keep-awake.js` pings itself, but a pinger inside the same service can't wake it once asleep — use an external uptime monitor for reliability.
 - The old `spoton-web.onrender.com` address returns 404 (`no-server`); use the duckdns domain.
 
-## Vercel
+## Vercel (main address: https://spoton.zohaibbaig.com/)
+The domain is set in the Vercel project; DNS is a CNAME at Porkbun.
 Preview/production builds work with the same env vars set in Project Settings. `.env.vercel*` files are gitignored.
 
 ## Firebase App Hosting
